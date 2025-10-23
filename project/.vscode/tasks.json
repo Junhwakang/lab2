@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "shell",
+      "label": "build-gugudan",
+      "command": "gcc",
+      "args": ["-g", "-O0", "app/gugudan.c", "-o", "app/gugudan"],
+      "group": "build",
+      "problemMatcher": "$gcc"
+    }
+  ]
+}
