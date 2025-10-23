@@ -1,0 +1,6 @@
+.cache/
+.config/procps/
+.dotnet/corefx/cryptography/crls/
+.landscape/
+.local/share/CMakeTools/
+.vscode-server/
